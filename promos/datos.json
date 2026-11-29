@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-11-27T09:36:12.294212+00:00",
+ "actualizado": "2026-11-29T20:14:18.863259+00:00",
  "promos": [
+  {
+   "id": "OfertasSupermercadosES/2179",
+   "canal": "OfertasSupermercadosES",
+   "numero": 2179,
+   "fecha": "2026-11-29T20:14:08+00:00",
+   "actualizado": "2026-11-29T20:14:18.747992+00:00",
+   "slug": "mayonesa-chovi-gratis-con-reembolso-2179",
+   "titulo": "Mayonesa Choví gratis con reembolso",
+   "titulo_seo": "Mayonesa Choví gratis con reembolso",
+   "descripcion": "Prueba la Mayonesa Original de Choví sin coste con esta promoción de reembolso. Compra el producto, sube tu ticket y recupera el importe.",
+   "resumen": "Choví lanza una promoción para que pruebes su Mayonesa Original: compra el producto, envía tu ticket y recupera lo que has pagado mediante reembolso.",
+   "cuerpo_html": "<p>Choví quiere que pruebes su <strong>Mayonesa Original</strong> sin que te suponga ningún gasto. Con esta promoción de reembolso compras el producto en tu supermercado habitual y, después, recuperas el dinero.</p><p>Antes de empezar, revisa las bases de la promoción para conocer el importe reembolsable, las fechas de compra y las condiciones completas.</p><h2>Cómo participar</h2><p>Estos son los pasos que tienes que seguir:</p><ul><li><strong>Compra</strong> tu Mayonesa Original Choví.</li><li>Haz una única foto en la que se vean el <strong>ticket de compra</strong> y el producto con el sticker promocional.</li><li><strong>Sube</strong> la foto y rellena el formulario de la promoción.</li><li><strong>Recibe</strong> tu reembolso.</li></ul>",
+   "categoria": "reembolso",
+   "marca": "Choví",
+   "imagen": "/img/promos/mayonesa-chovi-gratis-con-reembolso-2179.jpg",
+   "enlace": "?q=%23Reembolso",
+   "enlaces_extra": [
+    "https://promotions.savispain.es/promos/9rD4pBo/participations/new"
+   ],
+   "estado": "activa"
+  },
   {
    "id": "OfertasSupermercadosES/2178",
    "canal": "OfertasSupermercadosES",
