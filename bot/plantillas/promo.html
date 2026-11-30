@@ -56,15 +56,13 @@
 
     {{ p.cuerpo_html }}
 
-    {% if p.enlace and p.estado != 'agotada' %}
-    <a class="boton" href="{{ p.enlace }}" target="_blank" rel="noopener nofollow">Ir a la promoción</a>
-    {% elif p.estado == 'agotada' %}
+    {% if p.estado == 'agotada' %}
     <span class="boton apagado">Promoción finalizada</span>
-    {% endif %}
-
-    {% for extra in p.enlaces_extra %}
-    <a class="boton-sec" href="{{ extra }}" target="_blank" rel="noopener nofollow">{{ extra|replace('https://','')|replace('http://','')|truncate(45, true) }}</a>
+    {% else %}
+    {% for b in botones %}
+    <a class="{{ 'boton' if b.principal else 'boton-sec' }}" href="{{ b.url }}" target="_blank" rel="noopener nofollow">{{ b.texto }}</a>
     {% endfor %}
+    {% endif %}
 
     <div class="avisocanal">
       <strong>No te quedes sin la próxima</strong>
