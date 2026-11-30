@@ -212,7 +212,8 @@ class Generador:
                 if p.get("imagen")
                 else '<div class="sinfoto">🎁</div>'
             )
-            img = f'<div class="foto">{dentro}</div>'
+            fondo = f' style="--img:url(\'{p["imagen"]}\')"' if p.get("imagen") else ""
+            img = f'<div class="foto"{fondo}>{dentro}</div>'
             caducada = " caducada" if p.get("estado") == "agotada" else ""
             trozos.append(
                 f'<a class="tarjeta{caducada}" href="/promo/{p["slug"]}.html">{img}'
