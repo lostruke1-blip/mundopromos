@@ -5,7 +5,68 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
+import re
+
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+# ---------- botones de la promo ----------
+
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+
+_REDES = {
+    "facebook.com": "Facebook", "fb.com": "Facebook", "fb.me": "Facebook",
+    "instagram.com": "Instagram", "tiktok.com": "TikTok",
+    "youtube.com": "YouTube", "youtu.be": "YouTube", "x.com": "X", "twitter.com": "X",
+}
+# parametros de seguimiento que ensucian el enlace sin aportar nada
+_PARAMS_BASURA = ("igsh", "igshid", "fbclid", "gclid", "si", "mibextid")
+
+
+def _dominio(url: str) -> str:
+    host = urlsplit(url).netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def limpiar_enlace(url) -> str | None:
+    """Solo enlaces web completos (http/https), sin parametros de seguimiento.
+    Descarta los enlaces internos de Telegram, como los hashtags (?q=%23...)."""
+    url = (url or "").strip()
+    if not re.match(r"https?://[^/\s]+\.[^/\s]+", url):
+        return None
+    partes = urlsplit(url)
+    query = [(k, v) for k, v in parse_qsl(partes.query, keep_blank_values=True)
+             if k.lower() not in _PARAMS_BASURA and not k.lower().startswith("utm_")]
+    return urlunsplit((partes.scheme, partes.netloc, partes.path, urlencode(query), partes.fragment))
+
+
+def _red(url: str) -> str | None:
+    dom = _dominio(url)
+    for base, nombre in _REDES.items():
+        if dom == base or dom.endswith("." + base):
+            return nombre
+    return None
+
+
+def botones_promo(p: dict) -> list[dict]:
+    """[{url, texto, principal}] listos para pintar, sin duplicados."""
+    vistos, botones = set(), []
+    for url in [p.get("enlace")] + list(p.get("enlaces_extra") or []):
+        url = limpiar_enlace(url)
+        if not url or url in vistos:
+            continue
+        vistos.add(url)
+        red = _red(url)
+        principal = not botones
+        if red:
+            texto = f"Ir a su {red}"
+        elif principal:
+            texto = "Ir a la promoción"
+        else:
+            texto = f"Más información en {_dominio(url)}"
+        botones.append({"url": url, "texto": texto, "principal": principal})
+    return botones
+
+
 
 MESES = [
     "enero", "febrero", "marzo", "abril", "mayo", "junio",
@@ -85,6 +146,7 @@ class Generador:
         canal = "Mundopromosapp" if p.get("canal") == "Mundopromosapp" else "OfertasSupermercadosES"
         return plantilla.render(
             p=p,
+            botones=botones_promo(p),
             sitio=self.sitio,
             etiqueta_categoria=ETIQUETAS.get(p["categoria"], p["categoria"]),
             fecha_legible=fecha_legible(p.get("fecha")),
