@@ -37,7 +37,11 @@ article .meta{font-size:12.5px;color:var(--muted);margin-bottom:1.3rem}
 .portada-caja{position:relative;margin:0 0 1.5rem}
 .portada-caja .portada{margin-bottom:0}
 .portada-pista{position:absolute;right:10px;bottom:10px;background:rgba(8,22,25,.72);color:#fff;font-size:11.5px;font-weight:500;padding:5px 11px;border-radius:20px;pointer-events:none;backdrop-filter:blur(3px)}
-article .portada{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);border:1px solid var(--line);background:#f6fafa;margin-bottom:1.5rem;display:block}
+article .portada{width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:var(--r);border:1px solid var(--line);background:#f6fafa;margin-bottom:1.5rem;display:block}
+/* Foto entera; si no llena el ancho, los lados se rellenan con la misma foto difuminada */
+.portada-caja{overflow:hidden;border-radius:var(--r);border:1px solid var(--line);background:#f1f7f7}
+.portada-caja::before{content:"";position:absolute;inset:-30px;background:var(--img) center/cover no-repeat;filter:blur(24px) saturate(1.15);opacity:.6}
+.portada-caja .portada{position:relative;border:0;border-radius:0;background:transparent;margin:0 auto}
 article h2{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:1.25rem;font-weight:800;letter-spacing:-.3px;margin:1.9rem 0 .6rem}
 article p{margin-bottom:.9rem;font-size:15.5px;color:#28403f}
 article ul,article ol{margin:0 0 1.1rem 0;padding-left:1.3rem}
@@ -62,10 +66,11 @@ article strong{font-weight:600;color:var(--ink)}
 /* Las fotos llegan de Telegram en todos los formatos: capturas, carteles,
    fotos de producto. Un marco comun las iguala sin recortarlas mal. */
 .tarjeta .foto{position:relative;background:#f1f7f7;overflow:hidden}
+.tarjeta .foto::before{content:"";position:absolute;inset:-20px;background:var(--img) center/cover no-repeat;filter:blur(16px) saturate(1.15);opacity:.6;pointer-events:none}
 .tarjeta .foto::after{content:"";position:absolute;inset:0;box-shadow:inset 0 -36px 42px -30px rgba(17,38,43,.3);pointer-events:none}
-.tarjeta img{width:100%;height:170px;object-fit:cover;object-position:center;background:#f1f7f7;display:block;transition:transform .35s ease}
+.tarjeta img{position:relative;width:100%;height:200px;object-fit:contain;object-position:center;background:transparent;display:block;transition:transform .35s ease}
 .tarjeta:hover img{transform:scale(1.045)}
-.tarjeta .sinfoto{width:100%;height:170px;background:linear-gradient(135deg,var(--teal),var(--teal-dk));display:flex;align-items:center;justify-content:center;font-size:2.6rem}
+.tarjeta .sinfoto{position:relative;width:100%;height:200px;background:linear-gradient(135deg,var(--teal),var(--teal-dk));display:flex;align-items:center;justify-content:center;font-size:2.6rem}
 .tarjeta .cuerpo{padding:.85rem .95rem 1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
 .tarjeta h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:15.5px;font-weight:800;line-height:1.25;color:var(--ink);letter-spacing:-.2px}
 .tarjeta p{font-size:13px;color:var(--muted);line-height:1.45;flex:1}
