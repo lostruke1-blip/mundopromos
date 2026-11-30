@@ -48,7 +48,7 @@
     <p class="meta">Publicado el {{ fecha_legible }}{% if p.marca %} · {{ p.marca }}{% endif %}</p>
 
     {% if p.imagen %}
-    <figure class="portada-caja">
+    <figure class="portada-caja" style="--img:url('{{ p.imagen }}')">
       <img class="portada" src="{{ p.imagen }}" alt="{{ p.titulo }}" width="1200" height="800" loading="eager" fetchpriority="high">
       <figcaption class="portada-pista">Toca la imagen para verla completa</figcaption>
     </figure>
@@ -78,7 +78,7 @@
   <div class="rejilla">
     {% for r in relacionadas %}
     <a class="tarjeta{% if r.estado == 'agotada' %} caducada{% endif %}" href="/promo/{{ r.slug }}.html">
-      <div class="foto">{% if r.imagen %}<img src="{{ r.imagen }}" alt="{{ r.titulo }}" width="400" height="170" loading="lazy">{% else %}<div class="sinfoto">🎁</div>{% endif %}</div>
+      <div class="foto"{% if r.imagen %} style="--img:url('{{ r.imagen }}')"{% endif %}>{% if r.imagen %}<img src="{{ r.imagen }}" alt="{{ r.titulo }}" width="400" height="170" loading="lazy">{% else %}<div class="sinfoto">🎁</div>{% endif %}</div>
       <div class="cuerpo">
         <span class="etiqueta cat-{{ r.categoria }}">{{ r.etiqueta }}</span>
         <h3>{{ r.titulo }}</h3>
