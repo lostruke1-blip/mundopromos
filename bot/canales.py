@@ -62,6 +62,9 @@ def _fondo(estilo: str) -> str | None:
 
 
 def _es_enlace_util(url: str) -> bool:
+    # solo enlaces web completos: los hashtags de Telegram llegan como "?q=%23..."
+    if not re.match(r"https?://", url or ""):
+        return False
     return not any(d in url for d in DOMINIOS_IGNORADOS)
 
 
