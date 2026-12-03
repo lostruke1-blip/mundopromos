@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-11-30T10:54:45.993928+00:00",
+ "actualizado": "2026-12-03T09:04:16.019378+00:00",
  "promos": [
+  {
+   "id": "OfertasSupermercadosES/2180",
+   "canal": "OfertasSupermercadosES",
+   "numero": 2180,
+   "fecha": "2026-12-03T09:02:46+00:00",
+   "actualizado": "2026-12-03T09:04:15.847904+00:00",
+   "slug": "mi-dia-del-club-de-carrefour-el-16-de-2180",
+   "titulo": "Mi Día del Club de Carrefour: el 16 de diciembre de 2026",
+   "titulo_seo": "Mi Día del Club de Carrefour: 16 de diciembre de 2026",
+   "descripcion": "Carrefour celebra Mi Día del Club el 16 de diciembre de 2026. Te contamos cómo aprovecharlo con tu tarjeta Club y qué otras fechas tiene previstas la cadena.",
+   "resumen": "El próximo Mi Día del Club de Carrefour será el 16 de diciembre de 2026. Apunta la fecha y prepara tu tarjeta Club para aprovecharlo.",
+   "cuerpo_html": "<p>Carrefour tiene marcado en el calendario su próximo <strong>Mi Día del Club</strong>, que será el <strong>16 de diciembre de 2026</strong>. Es una cita pensada para los socios del club de la cadena, así que si todavía no tienes la tarjeta Club Carrefour, este es un buen momento para conseguirla.</p><p>Además de esta fecha, Carrefour ha anunciado el <strong>Día sin gluten</strong>, que todavía no tiene fecha confirmada y se anunciará más adelante.</p><p>Con la tarjeta Club Carrefour, además, se acumula el 1% de cada compra en ChequeAhorro.</p><h2>Cómo participar</h2><p>Para sacarle partido al día, sigue estos pasos:</p><ul><li><strong>Hazte socio del club</strong> si todavía no lo eres y ten tu tarjeta Club Carrefour a mano.</li><li><strong>Apunta el 16 de diciembre</strong> en tu calendario para no olvidarlo.</li><li><strong>Consulta las condiciones</strong> en la web de Carrefour antes de ir, para conocer las ventajas concretas del día.</li><li><strong>Presenta tu tarjeta en caja</strong> en la compra para acumular tus ventajas y el 1% en ChequeAhorro.</li></ul>",
+   "categoria": "chollo",
+   "marca": "Carrefour",
+   "imagen": "/img/promos/mi-dia-del-club-de-carrefour-el-16-de-2180.jpg",
+   "enlace": null,
+   "enlaces_extra": [],
+   "estado": "activa"
+  },
   {
    "id": "OfertasSupermercadosES/2179",
    "canal": "OfertasSupermercadosES",
@@ -714,6 +733,11 @@
    "enlace": "https://www.tiktok.com/@jeanpaulgaultier?_r=1&_t=ZN-99iqc5WV5PD",
    "enlaces_extra": [],
    "estado": "activa"
+  },
+  {
+   "id": "OfertasSupermercadosES/2164",
+   "descartada": true,
+   "version": 2
   }
  ]
 }
