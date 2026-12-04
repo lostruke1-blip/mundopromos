@@ -131,3 +131,16 @@ footer.sitio .aviso{max-width:58ch;margin:.8rem auto 0;line-height:1.5;font-size
 .co-mensaje{font-size:14.5px;color:#28403f;line-height:1.55;word-wrap:break-word;overflow-wrap:anywhere}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Movil: tarjetas en lista para ver mas promos de un vistazo */
+@media(max-width:559px){
+.rejilla{gap:10px}
+.tarjeta{flex-direction:row;min-height:118px}
+.tarjeta .foto{width:118px;flex-shrink:0;display:flex}
+.tarjeta img,.tarjeta .sinfoto{width:100%;height:auto;min-height:118px;flex:1}
+.tarjeta .sinfoto{font-size:2rem}
+.tarjeta .cuerpo{padding:.6rem .75rem .65rem;gap:.25rem;min-width:0}
+.tarjeta h3{font-size:14.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tarjeta p{font-size:12.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:none}
+.tarjeta .pie{font-size:11px;margin-top:auto}
+}

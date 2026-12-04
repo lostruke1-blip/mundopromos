@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T09:54:22.102466+00:00",
+ "actualizado": "2026-12-04T17:56:50.971759+00:00",
  "promos": [
   {
    "id": "Mundopromosapp/1790",
@@ -771,11 +771,6 @@
    "enlace": "https://www.tiktok.com/@jeanpaulgaultier?_r=1&_t=ZN-99iqc5WV5PD",
    "enlaces_extra": [],
    "estado": "activa"
-  },
-  {
-   "id": "OfertasSupermercadosES/2164",
-   "descartada": true,
-   "version": 2
   }
  ]
 }
