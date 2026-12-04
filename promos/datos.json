@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-04T07:38:15.966344+00:00",
+ "actualizado": "2026-12-04T09:54:22.102466+00:00",
  "promos": [
+  {
+   "id": "Mundopromosapp/1790",
+   "canal": "Mundopromosapp",
+   "numero": 1790,
+   "fecha": "2026-12-04T09:50:01+00:00",
+   "actualizado": "2026-12-04T09:54:21.539317+00:00",
+   "slug": "lavado-de-coche-gratis-en-ballenoil-con-el-calendario-1790",
+   "titulo": "Lavado de coche gratis en Ballenoil con el Calendario de Adviento",
+   "titulo_seo": "Lavado gratis en Ballenoil por el Calendario de Adviento",
+   "descripcion": "Ballenoil regala un lavado de coche gratis el 4 de diciembre dentro de su Calendario de Adviento. Te explicamos cómo conseguir tu código en la app.",
+   "resumen": "El 4 de diciembre, Ballenoil regala un lavado de coche gratis a través de su Calendario de Adviento. El código sale en la app, y solo está disponible ese día.",
+   "cuerpo_html": "<p>Ballenoil tiene preparado un <strong>lavado de coche gratis</strong> para el <strong>4 de diciembre</strong>, dentro de su Calendario de Adviento. La promoción es solo para ese día, así que conviene no dejarla pasar.</p><p>Además, el calendario va cambiando cada día: si entras en la app cada jornada, podrás descubrir nuevos regalos y premios.</p><h2>Cómo participar</h2><p>Conseguir tu código lleva un par de minutos:</p><ul><li>Abre la app de Ballenoil y entra en su Calendario de Adviento.</li><li>Ve a la pestaña <strong>Lavados</strong>.</li><li>Ahí encontrarás tu código de lavado gratuito.</li></ul>",
+   "categoria": "gratis",
+   "marca": "Ballenoil",
+   "imagen": "/img/promos/lavado-de-coche-gratis-en-ballenoil-con-el-calendario-1790.jpg",
+   "enlace": null,
+   "enlaces_extra": [],
+   "estado": "activa"
+  },
   {
    "id": "OfertasSupermercadosES/2181",
    "canal": "OfertasSupermercadosES",
