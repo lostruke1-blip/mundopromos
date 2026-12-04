@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-03T09:04:16.019378+00:00",
+ "actualizado": "2026-12-04T07:38:15.966344+00:00",
  "promos": [
+  {
+   "id": "OfertasSupermercadosES/2181",
+   "canal": "OfertasSupermercadosES",
+   "numero": 2181,
+   "fecha": "2026-12-04T07:30:47+00:00",
+   "actualizado": "2026-12-04T07:38:15.812414+00:00",
+   "slug": "griego-danone-proteina-gratis-con-reembolso-de-hasta-1-2181",
+   "titulo": "Griego Danone Proteína gratis con reembolso de hasta 1,99€",
+   "titulo_seo": "Griego Danone Proteína gratis con reembolso de 1,99€",
+   "descripcion": "Pruébalo gratis con el reembolso de hasta 1,99€ en el griego Danone Proteína. Promoción válida para residentes en península. Te contamos cómo participar.",
+   "resumen": "Reembolso de hasta 1,99€ por el nuevo griego natural Danone Proteína, para residentes en la península.",
+   "cuerpo_html": "<p>Danone acaba de lanzar su nuevo griego Danone Proteína, y para darlo a conocer tiene una promoción de reembolso: pruébalo gratis y te devuelven hasta 1,99€.</p><p>Es la versión natural, con 7g de proteína por ración, un 2% de materia grasa y sin azúcares añadidos.</p><p>La promoción es solo para residentes en la península, así que si vives en Canarias, Baleares, Ceuta o Melilla, no podrás participar.</p><h2>Cómo participar</h2><p>Estos son los pasos para conseguir tu reembolso:</p><ul><li>Compra el griego Danone Proteína en tu supermercado.</li><li>Entra en la web de la promoción y regístrate con tus datos.</li><li>Sube el ticket de compra y completa el formulario.</li><li>Espera a que validen tu participación y recibirás el reembolso según indiquen las bases de la promoción.</li></ul>",
+   "categoria": "reembolso",
+   "marca": "Danone",
+   "imagen": "/img/promos/griego-danone-proteina-gratis-con-reembolso-de-hasta-1-2181.jpg",
+   "enlace": "https://www.promocashbacksavispain.es/promos/griego/participations/new",
+   "enlaces_extra": [],
+   "estado": "activa"
+  },
   {
    "id": "OfertasSupermercadosES/2180",
    "canal": "OfertasSupermercadosES",
