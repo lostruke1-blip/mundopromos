@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-04T17:56:50.971759+00:00",
+ "actualizado": "2026-12-09T15:21:36.625552+00:00",
  "promos": [
+  {
+   "id": "OfertasSupermercadosES/2182",
+   "canal": "OfertasSupermercadosES",
+   "numero": 2182,
+   "fecha": "2026-12-09T15:10:01+00:00",
+   "actualizado": "2026-12-09T15:21:36.497764+00:00",
+   "slug": "muestras-gratis-de-queso-brie-empanado-y-churros-bites-2182",
+   "titulo": "Muestras gratis de Queso Brie empanado y Churros Bites de Carrefour",
+   "titulo_seo": "Muestras gratis Queso Brie y Churros Bites Carrefour",
+   "descripcion": "Apúntate al Fans 5 estrellas de Carrefour y prueba gratis el Queso Brie empanado o los Churros Bites. Plazo para inscribirse hasta el 14/12/2026.",
+   "resumen": "Carrefour ofrece probar gratis dos productos de su gama congelada a través de Fans 5 estrellas: Queso Brie empanado o Churros Bites. Hay de plazo hasta el 14/12/2026.",
+   "cuerpo_html": "<p>Carrefour ha lanzado una nueva iniciativa de <strong>Fans 5 estrellas</strong> que te permite probar de forma totalmente gratuita dos de sus productos ultracongelados: el <strong>Queso Brie empanado</strong>, de la marca Carrefour Extra y apto para airfryer, y los <strong>Churros Bites</strong>, de Carrefour Original, rellenos de crema de cacao con avellanas.</p><p>Las dos referencias son perfectas para una cena o un picoteo navideño, y puedes elegir cuál quieres probar a través del formulario de inscripción.</p><p>Recuerda que con la tarjeta Club Carrefour se acumula el 1% de cada compra en ChequeAhorro, por si después quieres seguir comprando estos productos.</p><h2>Cómo participar</h2><p>Solo tienes que apuntarte antes de que se acabe el plazo.</p><ul><li>Entra en el formulario de inscripción desde el botón de esta entrada.</li><li>Rellena tus datos y elige el producto que quieres probar.</li><li>Inscríbete antes del 14/12/2026 a las 23:59h.</li><li>Consulta las bases de la promoción para conocer las condiciones completas.</li></ul>",
+   "categoria": "muestra",
+   "marca": "Carrefour",
+   "imagen": "/img/promos/muestras-gratis-de-queso-brie-empanado-y-churros-bites-2182.jpg",
+   "enlace": "https://forms.gle/PMr8Z9W9HoENVMUUA",
+   "enlaces_extra": [],
+   "estado": "activa"
+  },
   {
    "id": "Mundopromosapp/1790",
    "canal": "Mundopromosapp",
@@ -771,6 +790,11 @@
    "enlace": "https://www.tiktok.com/@jeanpaulgaultier?_r=1&_t=ZN-99iqc5WV5PD",
    "enlaces_extra": [],
    "estado": "activa"
+  },
+  {
+   "id": "OfertasSupermercadosES/2164",
+   "descartada": true,
+   "version": 2
   }
  ]
 }
