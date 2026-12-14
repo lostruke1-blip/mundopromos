@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-09T15:21:36.625552+00:00",
+ "actualizado": "2026-12-14T18:54:52.285107+00:00",
  "promos": [
+  {
+   "id": "OfertasSupermercadosES/2183",
+   "canal": "OfertasSupermercadosES",
+   "numero": 2183,
+   "fecha": "2026-12-14T18:50:34+00:00",
+   "actualizado": "2026-12-14T18:54:52.128890+00:00",
+   "slug": "hazte-fan-5-estrellas-de-carrefour-y-prueba-productos-2183",
+   "titulo": "Hazte Fan 5 estrellas de Carrefour y prueba productos gratis",
+   "titulo_seo": "Fans 5 estrellas Carrefour (club de probador@s)",
+   "descripcion": "Apúntate al nuevo club Fans 5 estrellas de Carrefour y prueba gratis uno de dos productos. Puedes inscribirte hasta el 14/12/2026 a las 23:59 h.",
+   "resumen": "Carrefour abre el registro de su nuevo club Fans 5 estrellas, con el que puedes probar gratis uno de dos productos. Tienes de plazo hasta el 14/12/2026 a las 23:59 h.",
+   "cuerpo_html": "<p>Carrefour ha abierto las inscripciones para su nuevo club Fans 5 estrellas, una oportunidad para probar de forma totalmente gratuita uno de dos productos de la marca.</p><p>El plazo para apuntarse termina el 14/12/2026 a las 23:59 h, así que conviene no dejarlo para el último momento. Si ya eres cliente, recuerda que con la tarjeta Club Carrefour se acumula el 1% de cada compra en ChequeAhorro.</p><h2>Cómo participar</h2><p>Lo que tienes que hacer es muy sencillo:</p><ul><li>Pulsa el botón de esta entrada para acceder al formulario de inscripción.</li><li>Rellena tus datos y envía la solicitud antes de la fecha límite.</li><li>Consulta las bases de la promoción en la web oficial para conocer todas las condiciones.</li></ul>",
+   "categoria": "muestra",
+   "marca": "Carrefour",
+   "imagen": null,
+   "enlace": "https://forms.gle/PMr8Z9W9HoENVMUUA",
+   "enlaces_extra": [],
+   "estado": "activa"
+  },
   {
    "id": "OfertasSupermercadosES/2182",
    "canal": "OfertasSupermercadosES",
