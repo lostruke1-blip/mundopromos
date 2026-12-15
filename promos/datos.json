@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-14T18:54:52.285107+00:00",
+ "actualizado": "2026-12-15T14:29:13.653867+00:00",
  "promos": [
+  {
+   "id": "Mundopromosapp/1791",
+   "canal": "Mundopromosapp",
+   "numero": 1791,
+   "fecha": "2026-12-15T14:25:20+00:00",
+   "actualizado": "2026-12-15T14:29:12.617042+00:00",
+   "slug": "prueba-gratis-la-crema-de-noche-resveratrol-lift-de-1791",
+   "titulo": "Prueba gratis la crema de noche Resveratrol-Lift de Caudalie",
+   "titulo_seo": "Prueba gratis Resveratrol-Lift de Caudalie",
+   "descripcion": "Caudalie busca más de 1.400 personas para probar gratis su crema de noche Resveratrol-Lift. Mira cómo apuntarte y qué promete este cuidado.",
+   "resumen": "Caudalie busca a más de 1.400 personas para probar gratis su crema de noche Resveratrol-Lift. Te contamos qué promete y cómo apuntarte.",
+   "cuerpo_html": "<p>Caudalie busca a más de 1.400 personas para probar gratis su crema de noche <strong>Resveratrol-Lift</strong>, un cuidado facial pensado para la noche.</p><p>Según las pruebas <em>in vitro</em> de los ingredientes que recoge la propia marca, la fórmula multiplica por 5 la producción de colágeno y por 2 la de ácido hialurónico. Son resultados de laboratorio, así que no se pueden dar por garantizados en tu piel.</p><h2>Cómo participar</h2><p>Si quieres probarla, el proceso se hace desde la web de la promoción.</p><ul><li>Pulsa el botón de la promoción para entrar en la página de Caudalie.</li><li>Rellena el formulario de inscripción con tus datos.</li><li>Lee las bases y condiciones antes de enviarlo, porque ahí se detalla todo el proceso.</li></ul>",
+   "categoria": "muestra",
+   "marca": "Caudalie",
+   "imagen": "/img/promos/prueba-gratis-la-crema-de-noche-resveratrol-lift-de-1791.jpg",
+   "enlace": "https://es.caudalie.com/testing/resveratrol-lift-vip",
+   "enlaces_extra": [],
+   "estado": "activa"
+  },
   {
    "id": "OfertasSupermercadosES/2183",
    "canal": "OfertasSupermercadosES",
