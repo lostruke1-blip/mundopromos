@@ -1,6 +1,25 @@
 {
- "actualizado": "2026-12-15T14:29:13.653867+00:00",
+ "actualizado": "2026-12-16T08:18:06.708034+00:00",
  "promos": [
+  {
+   "id": "OfertasSupermercadosES/2184",
+   "canal": "OfertasSupermercadosES",
+   "numero": 2184,
+   "fecha": "2026-12-16T08:05:18+00:00",
+   "actualizado": "2026-12-16T08:18:06.589796+00:00",
+   "slug": "proximo-dia-del-club-en-carrefour-diciembre-2026-2184",
+   "titulo": "Próximo día del Club en Carrefour: diciembre 2026",
+   "titulo_seo": "Próximo día del Club en Carrefour (diciembre 2026)",
+   "descripcion": "Carrefour prepara su próximo día del Club para diciembre de 2026. Te contamos qué es y cómo sacarle partido con la tarjeta Club Carrefour.",
+   "resumen": "Carrefour anuncia su próximo día del Club para diciembre de 2026. Ten a mano la tarjeta Club Carrefour para no perderte la fecha.",
+   "cuerpo_html": "<p>Carrefour tiene previsto su próximo día del Club para diciembre de 2026, una cita dirigida a quienes tienen la tarjeta Club Carrefour. Las condiciones y las ventajas de cada edición se publican en la web de la marca, así que conviene revisarla antes de la fecha.</p><p>Recuerda que con la tarjeta Club Carrefour se acumula el 1% de cada compra en ChequeAhorro, así que cualquier compra que hagas ya suma para tus próximos gastos.</p><h2>Cómo participar</h2><p>Para aprovechar el día del Club, lo primero es tener la tarjeta a mano.</p><ul><li>Solicita o ten activa tu tarjeta Club Carrefour.</li><li>Consulta las bases y las fechas exactas en la web de Carrefour cuando se publiquen.</li><li>Haz tu compra el día indicado presentando tu tarjeta Club Carrefour.</li></ul>",
+   "categoria": "chollo",
+   "marca": "Carrefour",
+   "imagen": null,
+   "enlace": null,
+   "enlaces_extra": [],
+   "estado": "activa"
+  },
   {
    "id": "Mundopromosapp/1791",
    "canal": "Mundopromosapp",
