@@ -95,6 +95,26 @@ CASOS ESPECIALES
   claramente y explica que hay que interactuar con las cuentas oficiales de la
   marca para que el anuncio aparezca.
 
+FECHAS Y CADUCIDAD
+- Te digo la fecha en que se publico el mensaje. Usala para entender "hoy",
+  "manana", "este jueves", "hasta el domingo"...
+- En "fecha_fin" pon el ULTIMO DIA en que se puede participar, comprar, pedir
+  o canjear, en formato AAAA-MM-DD. Si la promo es de un solo dia (por ejemplo
+  "el 4 de diciembre lavado gratis"), ese dia es la fecha_fin.
+- Si hay periodo de compra y otro plazo para pedir el reembolso, pon el plazo
+  de compra: despues ya no sirve para quien la descubre.
+- Si no aparece ninguna fecha clara, pon null. Nunca la inventes.
+
+RECORDATORIOS Y REPETICIONES
+- Te paso tambien las promos que YA estan publicadas en la web.
+- Si el mensaje es un recordatorio o una repeticion de una de ellas (misma
+  promocion de la misma marca: "recordad que...", "ultimo dia", "sigue activa",
+  "manana es el dia", una nueva tirada de la misma ruleta, el mismo club de
+  probadores anunciado otra vez...), pon en "duplicada_de" el id de esa promo.
+  En ese caso no se publica otra entrada.
+- Si es una promocion distinta aunque sea de la misma marca (otro producto,
+  otra campana, otro mes con condiciones nuevas), "duplicada_de" va a null.
+
 Devuelves SOLO un objeto JSON valido, sin texto alrededor, con estas claves:
 {
   "titulo": "titulo corto para la tarjeta, maximo 70 caracteres",
@@ -104,12 +124,14 @@ Devuelves SOLO un objeto JSON valido, sin texto alrededor, con estas claves:
   "cuerpo_html": "<p>...</p><h2>Cómo participar</h2><ul><li>...</li></ul>",
   "categoria": "una de: muestra, reembolso, cupon, sorteo, chollo, gratis",
   "marca": "marca o tienda principal, o null si no se identifica",
+  "fecha_fin": "AAAA-MM-DD o null",
+  "duplicada_de": "id de la promo ya publicada que repite, o null",
   "publicable": true
 }
 
 Pon "publicable": false solo si ni el texto ni las imagenes contienen una
-promocion real (por ejemplo un aviso del canal, un saludo, un meme o un mensaje
-administrativo), o si las imagenes estan tan borrosas que no sacas nada en claro."""
+promocion real (por ejemplo un aviso del canal, un saludo, un meme, un mensaje
+administrativo, una encuesta o una felicitacion), o si las imagenes estan tan borrosas que no sacas nada en claro."""
 
 
 class _Fallo:
@@ -138,6 +160,30 @@ def _limpiar_json(bruto: str) -> str:
     return bruto
 
 
+_RE_FECHA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def fecha_valida(valor) -> str | None:
+    """'AAAA-MM-DD' si es una fecha real; None en cualquier otro caso."""
+    from datetime import date
+
+    if not isinstance(valor, str) or not _RE_FECHA.match(valor.strip()):
+        return None
+    try:
+        return date.fromisoformat(valor.strip()).isoformat()
+    except ValueError:
+        return None
+
+
+def _lista_activas(activas: list[dict] | None) -> str:
+    if not activas:
+        return "ninguna"
+    return "\n".join(
+        f"- id {a['id']} · {str(a.get('fecha') or '')[:10]} · {a.get('titulo', '')}"
+        for a in activas[:60]
+    )
+
+
 def generar_slug(texto: str, numero: int) -> str:
     base = unicodedata.normalize("NFKD", texto or "promo")
     base = base.encode("ascii", "ignore").decode("ascii").lower()
@@ -157,6 +203,8 @@ class Redactor:
         canal: str,
         enlaces: list[str],
         imagenes: list[bytes] | None = None,
+        fecha: str | None = None,
+        activas: list[dict] | None = None,
     ) -> dict | None:
         """Devuelve el dict de la entrada o None si no es publicable.
 
@@ -179,6 +227,8 @@ class Redactor:
             )
 
         contexto = (
+            f"Fecha de publicacion del mensaje: {(fecha or '')[:10] or 'desconocida'}\n"
+            f"Promos ya publicadas en la web:\n{_lista_activas(activas)}\n\n"
             f"Canal de origen: {canal}\n"
             f"Enlaces detectados (NO los metas en el cuerpo, son para los botones): "
             f"{', '.join(enlaces[:5]) if enlaces else 'ninguno'}\n\n"
@@ -246,4 +296,60 @@ class Redactor:
         datos.setdefault("descripcion", datos.get("resumen", ""))
         datos.setdefault("resumen", "")
         datos.setdefault("marca", None)
+        datos["fecha_fin"] = fecha_valida(datos.get("fecha_fin"))
+        dup = datos.get("duplicada_de")
+        ids = {str(a["id"]) for a in (activas or [])}
+        datos["duplicada_de"] = str(dup) if dup is not None and str(dup) in ids else None
         return datos
+
+    def revisar_publicadas(self, promos: list[dict]) -> dict | None:
+        """Repaso de lo ya publicado: fecha_fin de cada promo y cuales son
+        recordatorios de otra anterior. Una sola llamada, solo texto.
+        Devuelve {id: {"fecha_fin": ..., "duplicada_de": ...}} o None si falla."""
+        lineas = []
+        for p in promos:
+            texto = re.sub(r"<[^>]+>", " ", p.get("cuerpo_html") or "")
+            texto = re.sub(r"\s+", " ", texto)[:600]
+            lineas.append(
+                f"### id {p['id']} · publicada {str(p.get('fecha') or '')[:10]}\n"
+                f"{p.get('titulo', '')}\n{p.get('resumen', '')}\n{texto}"
+            )
+        prompt = (
+            "Estas son las promociones publicadas en una web espanola de chollos. "
+            "Para cada una dime:\n"
+            "- fecha_fin: el ultimo dia en que se puede participar, comprar, pedir o "
+            "canjear (AAAA-MM-DD). Si es de un solo dia, ese dia. Si hay periodo de "
+            "compra y otro para pedir el reembolso, el de compra. Interpreta fechas "
+            "sin ano segun la fecha de publicacion. Si no hay ninguna fecha clara, null. "
+            "No la inventes.\n"
+            "- duplicada_de: si es un recordatorio o repeticion de OTRA promo de la "
+            "lista publicada ANTES (misma promocion de la misma marca), el id de esa "
+            "anterior; si no, null. Distinto producto o distinta campana no cuenta.\n\n"
+            "Responde SOLO con JSON: {\"<id>\": {\"fecha_fin\": ..., \"duplicada_de\": ...}, ...} "
+            "con todas las promos.\n\n" + "\n\n".join(lineas)
+        )
+        try:
+            respuesta = self.cliente.messages.create(
+                model=self.modelo,
+                max_tokens=16000,
+                messages=[{"role": "user", "content": prompt}],
+            )
+            bruto = "".join(
+                b.text for b in respuesta.content if getattr(b, "type", "") == "text"
+            )
+            datos = json.loads(_limpiar_json(bruto))
+        except Exception as e:  # noqa: BLE001
+            log.warning("Repaso de fechas fallido (%s), se reintenta luego", e)
+            return None
+        ids = {str(p["id"]) for p in promos}
+        limpio = {}
+        for pid, v in (datos or {}).items():
+            if str(pid) not in ids or not isinstance(v, dict):
+                continue
+            dup = v.get("duplicada_de")
+            limpio[str(pid)] = {
+                "fecha_fin": fecha_valida(v.get("fecha_fin")),
+                "duplicada_de": str(dup) if dup is not None and str(dup) in ids
+                and str(dup) != str(pid) else None,
+            }
+        return limpio
