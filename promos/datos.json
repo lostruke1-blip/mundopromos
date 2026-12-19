@@ -1,6 +1,27 @@
 {
- "actualizado": "2026-12-19T07:55:49.979356+00:00",
+ "actualizado": "2026-12-19T08:11:44.527441+00:00",
  "promos": [
+  {
+   "id": "OfertasSupermercadosES/2185",
+   "canal": "OfertasSupermercadosES",
+   "numero": 2185,
+   "fecha": "2026-12-19T08:10:25+00:00",
+   "actualizado": "2026-12-19T08:11:44.404268+00:00",
+   "slug": "lenor-aire-fresco-gratis-con-la-cuponera-2185",
+   "titulo": "Lenor Aire Fresco gratis con La Cuponera",
+   "titulo_seo": "Lenor Aire Fresco gratis con reembolso del 100%",
+   "descripcion": "Suavizante Lenor Aire Fresco de 50 lavados gratis con La Cuponera: reembolso del 100% al desbloquear el cupón en la app. Consulta las condiciones.",
+   "resumen": "Suavizante Lenor Aire Fresco de 50 lavados gratis con reembolso del 100% a través de La Cuponera.",
+   "cuerpo_html": "<p>La Cuponera tiene un nuevo producto gratis para ti, Mundopromer: el suavizante <strong>Lenor Aire Fresco de 50 lavados</strong>. Te devuelven el 100% de su precio, así que no pagas nada por una unidad.</p><p>El cupón es válido por la compra de <strong>una sola unidad</strong> del suavizante Lenor Aire Fresco de 50 lavados. Para activarlo tienes que desbloquearlo desde la app de La Cuponera.</p><h2>Cómo participar</h2><p>Estos son los pasos, en orden.</p><ul><li>Entra en la promoción desde el botón de esta entrada.</li><li>Desbloquea el cupón en la app de La Cuponera.</li><li>Compra una unidad del suavizante Lenor Aire Fresco de 50 lavados.</li><li>Pide el reembolso siguiendo los pasos que te indique la app.</li></ul>",
+   "categoria": "reembolso",
+   "marca": "Lenor",
+   "imagen": "/img/promos/lenor-aire-fresco-gratis-con-la-cuponera-2185.jpg",
+   "enlace": "https://lacuponera.go.link/8wxk0",
+   "enlaces_extra": [],
+   "estado": "activa",
+   "fecha_fin": null,
+   "repaso": 1
+  },
   {
    "id": "OfertasSupermercadosES/2184",
    "canal": "OfertasSupermercadosES",
