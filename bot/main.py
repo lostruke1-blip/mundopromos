@@ -25,7 +25,7 @@ import json
 import logging
 import os
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import canales
 from generador import RUTA_PLANTILLAS, Generador
@@ -46,6 +46,46 @@ RUTA_HUELLA = "promos/plantillas.txt"
 # version anterior se vuelve a mirar una vez: las publicaciones de solo foto
 # se tiraban cuando el redactor todavia no sabia leer imagenes.
 VERSION_REDACTOR = 2
+
+# Cuanto dura una promo que no dice hasta cuando vale. Las muestras de
+# anuncios en redes se cortan solas a las pocas semanas.
+DIAS_SIN_FECHA = {"muestra": 15}
+DIAS_SIN_FECHA_OTRAS = 30
+# Se sube para volver a pasar el repaso de fechas por todo lo publicado
+VERSION_REPASO = 1
+
+
+def fecha_caducidad(p: dict) -> date | None:
+    """Ultimo dia en que la promo cuenta como activa."""
+    if p.get("fecha_fin"):
+        try:
+            return date.fromisoformat(p["fecha_fin"])
+        except ValueError:
+            pass
+    base = max(str(p.get("fecha") or "")[:10], str(p.get("renovada") or "")[:10])
+    try:
+        inicio = date.fromisoformat(base)
+    except ValueError:
+        return None
+    dias = DIAS_SIN_FECHA.get(p.get("categoria"), DIAS_SIN_FECHA_OTRAS)
+    return inicio + timedelta(days=dias)
+
+
+def caducar(conocidas: dict, hoy: date) -> int:
+    """Marca como agotadas las promos cuya fecha ya paso. Devuelve cuantas."""
+    n = 0
+    for p in conocidas.values():
+        if p.get("descartada") or p.get("estado") == "agotada":
+            continue
+        fin = fecha_caducidad(p)
+        if fin and hoy > fin:
+            p["estado"] = "agotada"
+            p["motivo_agotada"] = "fecha"
+            p["actualizado"] = datetime.now(timezone.utc).isoformat()
+            n += 1
+            log.info("  %s caducada (%s) · %s", p["id"], fin, p.get("titulo", "")[:50])
+    return n
+
 
 # Huecos de la portada que rellena el bot. Cada uno dice que promos lleva
 # y cuantas caben. Si un hueco no existe en index.html, se ignora.
@@ -107,9 +147,46 @@ class Publicador:
             log.warning("datos.json ilegible, empiezo de cero")
             return []
 
+    def _repasar_publicadas(self, conocidas: dict) -> int:
+        """Una sola vez: saca la fecha de fin de lo ya publicado y marca como
+        agotados los recordatorios que entraron como promos nuevas."""
+        pendientes = [
+            p for p in conocidas.values()
+            if not p.get("descartada") and p.get("repaso", 0) < VERSION_REPASO
+        ]
+        if not pendientes:
+            return 0
+        pendientes.sort(key=lambda p: p.get("fecha") or "")
+        resultado = self.redactor.revisar_publicadas(pendientes)
+        if resultado is None:
+            return 0
+        cambios = 0
+        for p in pendientes:
+            r = resultado.get(str(p["id"]), {})
+            if r.get("fecha_fin") and not p.get("fecha_fin"):
+                p["fecha_fin"] = r["fecha_fin"]
+            original = conocidas.get(r.get("duplicada_de") or "")
+            if original and original is not p and p.get("estado") != "agotada":
+                p["estado"] = "agotada"
+                p["motivo_agotada"] = "recordatorio"
+                original["renovada"] = max(
+                    str(original.get("renovada") or ""), str(p.get("fecha") or "")
+                )
+                if p.get("fecha_fin") and (
+                    not original.get("fecha_fin") or p["fecha_fin"] > original["fecha_fin"]
+                ):
+                    original["fecha_fin"] = p["fecha_fin"]
+                log.info("  %s era recordatorio de %s", p["id"], original["id"])
+            p["repaso"] = VERSION_REPASO
+            cambios += 1
+            log.info("  repaso %s · fin %s · %s", p["id"], p.get("fecha_fin"), p.get("titulo", "")[:45])
+        return cambios
+
     # ---------- publicacion ----------
 
-    def _crear_entrada(self, pub: canales.Publicacion) -> tuple[dict, dict] | None:
+    def _crear_entrada(
+        self, pub: canales.Publicacion, conocidas: dict | None = None
+    ) -> tuple[dict, dict] | None:
         """Devuelve (entrada, archivos_binarios) o None si no se publica."""
         if pub.reenviada:
             return None
@@ -122,11 +199,31 @@ class Publicador:
             log.info("  %s sin texto ni foto aprovechable", pub.id)
             return None
 
-        redactado = self.redactor.redactar(pub.texto, pub.canal, pub.enlaces, fotos)
+        conocidas = conocidas or {}
+        activas = sorted(
+            (p for p in conocidas.values()
+             if not p.get("descartada") and p.get("estado") != "agotada"),
+            key=lambda p: p.get("fecha") or "", reverse=True,
+        )
+        redactado = self.redactor.redactar(
+            pub.texto, pub.canal, pub.enlaces, fotos, fecha=pub.fecha, activas=activas
+        )
         if redactado is FALLO:
             return FALLO
         if not redactado:
             log.info("  %s descartada por el redactor", pub.id)
+            return None
+        original = conocidas.get(redactado.get("duplicada_de") or "")
+        if original:
+            # Recordatorio de algo ya publicado: no se repite, pero le alarga
+            # la vida a la original si trae una fecha nueva.
+            original["renovada"] = pub.fecha
+            if redactado.get("fecha_fin") and (
+                not original.get("fecha_fin") or redactado["fecha_fin"] > original["fecha_fin"]
+            ):
+                original["fecha_fin"] = redactado["fecha_fin"]
+            self._renovadas += 1
+            log.info("  %s es recordatorio de %s, no se publica", pub.id, original["id"])
             return None
 
         slug = generar_slug(redactado["titulo"], pub.numero)
@@ -155,6 +252,8 @@ class Publicador:
             "enlace": pub.enlace_principal,
             "enlaces_extra": pub.enlaces[1:3],
             "estado": "agotada" if pub.agotada else "activa",
+            "fecha_fin": redactado.get("fecha_fin"),
+            "repaso": VERSION_REPASO,
         }
         return entrada, binarios
 
@@ -252,6 +351,8 @@ class Publicador:
         promos = self.cargar_promos()
         conocidas = {p["id"]: p for p in promos}
         nuevas, binarios, cambios = [], {}, 0
+        self._renovadas = 0
+        cambios += self._repasar_publicadas(conocidas)
 
         for canal in self.canales:
             try:
@@ -293,7 +394,7 @@ class Publicador:
                 if len(nuevas) >= self.max_por_ciclo:
                     log.info("  tope de %d por ciclo alcanzado", self.max_por_ciclo)
                     break
-                resultado = self._crear_entrada(pub)
+                resultado = self._crear_entrada(pub, conocidas)
                 if resultado is FALLO:
                     # fallo pasajero: ni la publicamos ni la damos por perdida
                     log.info("  %s se queda para la siguiente vuelta", pub.id)
@@ -312,6 +413,8 @@ class Publicador:
                 binarios.update(bins)
                 log.info("  + %s · %s", entrada["categoria"], entrada["titulo"])
 
+        cambios += self._renovadas
+        cambios += caducar(conocidas, datetime.now(timezone.utc).date())
         publicables = [p for p in conocidas.values() if not p.get("descartada")]
 
         if not nuevas and not cambios:
@@ -358,7 +461,7 @@ class Publicador:
                 else f"{len(nuevas)} promos nuevas"
             )
         else:
-            mensaje = f"{cambios} promos marcadas como agotadas"
+            mensaje = f"Actualiza {cambios} promos (caducadas, recordatorios o fechas)"
 
         sha = self.repo.commit(archivos, mensaje)
         log.info("Commit %s · %d archivos", (sha or "")[:7], len(archivos))
