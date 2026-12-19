@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T08:18:06.708034+00:00",
+ "actualizado": "2026-12-19T07:55:49.979356+00:00",
  "promos": [
   {
    "id": "OfertasSupermercadosES/2184",
@@ -18,7 +18,9 @@
    "imagen": null,
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "motivo_agotada": "recordatorio",
+   "repaso": 1
   },
   {
    "id": "Mundopromosapp/1791",
@@ -37,7 +39,8 @@
    "imagen": "/img/promos/prueba-gratis-la-crema-de-noche-resveratrol-lift-de-1791.jpg",
    "enlace": "https://es.caudalie.com/testing/resveratrol-lift-vip",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "activa",
+   "repaso": 1
   },
   {
    "id": "OfertasSupermercadosES/2183",
@@ -56,14 +59,17 @@
    "imagen": null,
    "enlace": "https://forms.gle/PMr8Z9W9HoENVMUUA",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-12-14",
+   "motivo_agotada": "recordatorio",
+   "repaso": 1
   },
   {
    "id": "OfertasSupermercadosES/2182",
    "canal": "OfertasSupermercadosES",
    "numero": 2182,
    "fecha": "2026-12-09T15:10:01+00:00",
-   "actualizado": "2026-12-09T15:21:36.497764+00:00",
+   "actualizado": "2026-12-19T07:55:49.828303+00:00",
    "slug": "muestras-gratis-de-queso-brie-empanado-y-churros-bites-2182",
    "titulo": "Muestras gratis de Queso Brie empanado y Churros Bites de Carrefour",
    "titulo_seo": "Muestras gratis Queso Brie y Churros Bites Carrefour",
@@ -75,14 +81,18 @@
    "imagen": "/img/promos/muestras-gratis-de-queso-brie-empanado-y-churros-bites-2182.jpg",
    "enlace": "https://forms.gle/PMr8Z9W9HoENVMUUA",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-12-14",
+   "repaso": 1,
+   "renovada": "2026-12-14T18:50:34+00:00",
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1790",
    "canal": "Mundopromosapp",
    "numero": 1790,
    "fecha": "2026-12-04T09:50:01+00:00",
-   "actualizado": "2026-12-04T09:54:21.539317+00:00",
+   "actualizado": "2026-12-19T07:55:49.828351+00:00",
    "slug": "lavado-de-coche-gratis-en-ballenoil-con-el-calendario-1790",
    "titulo": "Lavado de coche gratis en Ballenoil con el Calendario de Adviento",
    "titulo_seo": "Lavado gratis en Ballenoil por el Calendario de Adviento",
@@ -94,7 +104,10 @@
    "imagen": "/img/promos/lavado-de-coche-gratis-en-ballenoil-con-el-calendario-1790.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-12-04",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2181",
@@ -113,14 +126,15 @@
    "imagen": "/img/promos/griego-danone-proteina-gratis-con-reembolso-de-hasta-1-2181.jpg",
    "enlace": "https://www.promocashbacksavispain.es/promos/griego/participations/new",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "activa",
+   "repaso": 1
   },
   {
    "id": "OfertasSupermercadosES/2180",
    "canal": "OfertasSupermercadosES",
    "numero": 2180,
    "fecha": "2026-12-03T09:02:46+00:00",
-   "actualizado": "2026-12-03T09:04:15.847904+00:00",
+   "actualizado": "2026-12-19T07:55:49.828376+00:00",
    "slug": "mi-dia-del-club-de-carrefour-el-16-de-2180",
    "titulo": "Mi Día del Club de Carrefour: el 16 de diciembre de 2026",
    "titulo_seo": "Mi Día del Club de Carrefour: 16 de diciembre de 2026",
@@ -132,7 +146,11 @@
    "imagen": "/img/promos/mi-dia-del-club-de-carrefour-el-16-de-2180.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-12-16",
+   "repaso": 1,
+   "renovada": "2026-12-16T08:05:18+00:00",
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2179",
@@ -153,14 +171,15 @@
    "enlaces_extra": [
     "https://promotions.savispain.es/promos/9rD4pBo/participations/new"
    ],
-   "estado": "activa"
+   "estado": "activa",
+   "repaso": 1
   },
   {
    "id": "OfertasSupermercadosES/2178",
    "canal": "OfertasSupermercadosES",
    "numero": 2178,
    "fecha": "2026-11-27T09:34:30+00:00",
-   "actualizado": "2026-11-27T09:36:12.129195+00:00",
+   "actualizado": "2026-12-19T07:55:49.828395+00:00",
    "slug": "ruleta-black-friday-en-la-app-de-dia-2178",
    "titulo": "Ruleta Black Friday en la app de Dia",
    "titulo_seo": "Ruleta Black Friday de Dia en la app (25-30 nov 2026)",
@@ -172,14 +191,17 @@
    "imagen": "/img/promos/ruleta-black-friday-en-la-app-de-dia-2178.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-11-30",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1789",
    "canal": "Mundopromosapp",
    "numero": 1789,
    "fecha": "2026-11-27T08:10:01+00:00",
-   "actualizado": "2026-11-27T08:19:51.736326+00:00",
+   "actualizado": "2026-12-19T07:55:49.828410+00:00",
    "slug": "muestra-gratis-de-perfume-calvin-klein-en-redes-sociales-1789",
    "titulo": "Muestra gratis de perfume Calvin Klein en redes sociales",
    "titulo_seo": "Muestra gratis de perfume Calvin Klein: cómo conseguirla",
@@ -193,14 +215,16 @@
    "enlaces_extra": [
     "https://www.instagram.com/calvinklein?igsh=ZnFkaTllOGloN3J6"
    ],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2177",
    "canal": "OfertasSupermercadosES",
    "numero": 2177,
    "fecha": "2026-11-17T17:04:01+00:00",
-   "actualizado": "2026-11-17T17:07:23.036508+00:00",
+   "actualizado": "2026-12-19T07:55:49.828424+00:00",
    "slug": "productos-gratis-para-socios-de-el-club-carrefour-desde-2177",
    "titulo": "Productos gratis para socios de El Club Carrefour desde el 18/11",
    "titulo_seo": "Productos gratis con El Club Carrefour desde el 18/11",
@@ -212,7 +236,9 @@
    "imagen": "/img/promos/productos-gratis-para-socios-de-el-club-carrefour-desde-2177.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2176",
@@ -231,14 +257,16 @@
    "imagen": "/img/promos/ariel-pods-o-liquido-2-de-reembolso-con-la-2176.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "activa",
+   "fecha_fin": "2027-01-31",
+   "repaso": 1
   },
   {
    "id": "OfertasSupermercadosES/2175",
    "canal": "OfertasSupermercadosES",
    "numero": 2175,
    "fecha": "2026-11-16T20:34:34+00:00",
-   "actualizado": "2026-11-17T14:36:07.861663+00:00",
+   "actualizado": "2026-12-19T07:55:49.828439+00:00",
    "slug": "licores-del-mono-botella-gratis-al-comprar-2-2175",
    "titulo": "Licores del Mono: botella gratis al comprar 2",
    "titulo_seo": "Licores del Mono: botella gratis al comprar 2",
@@ -250,14 +278,16 @@
    "imagen": "/img/promos/licores-del-mono-botella-gratis-al-comprar-2-2175.jpg",
    "enlace": "https://promociones.licoresdelmono.com/",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1788",
    "canal": "Mundopromosapp",
    "numero": 1788,
    "fecha": "2026-11-16T19:04:38+00:00",
-   "actualizado": "2026-11-17T10:23:54.260336+00:00",
+   "actualizado": "2026-12-19T07:55:49.828451+00:00",
    "slug": "muestra-gratis-del-perfume-terre-d-hermes-en-redes-1788",
    "titulo": "Muestra gratis del perfume Terre d'Hermès en redes sociales",
    "titulo_seo": "Muestra gratis perfume Terre d'Hermès",
@@ -271,14 +301,16 @@
    "enlaces_extra": [
     "https://instagram.com/hermes?igshid=YmMyMTA2M2Y="
    ],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2174",
    "canal": "OfertasSupermercadosES",
    "numero": 2174,
    "fecha": "2026-11-15T18:31:25+00:00",
-   "actualizado": "2026-11-17T14:35:58.006925+00:00",
+   "actualizado": "2026-12-19T07:55:49.828464+00:00",
    "slug": "muestras-gratis-de-productos-carrefour-con-fans-5-estrellas-2174",
    "titulo": "Muestras gratis de productos Carrefour con Fans 5 estrellas",
    "titulo_seo": "Muestras gratis en Carrefour: Fans 5 estrellas",
@@ -290,14 +322,17 @@
    "imagen": null,
    "enlace": "https://docs.google.com/forms/d/e/1FAIpQLSc3ZDu_VwSA3ol0xO2Hrsv359i9slOArQNzsloLzi8rd5pwAQ/viewform?",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-11-15",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2173",
    "canal": "OfertasSupermercadosES",
    "numero": 2173,
    "fecha": "2026-11-13T09:05:18+00:00",
-   "actualizado": "2026-11-17T14:35:00.079398+00:00",
+   "actualizado": "2026-12-19T07:55:49.828478+00:00",
    "slug": "estuches-old-spice-cold-spice-1-39-por-set-2173",
    "titulo": "Estuches Old Spice Cold Spice: 1,39€ por set llevando 2",
    "titulo_seo": "Old Spice Cold Spice a 1,39€/set en Carrefour",
@@ -309,14 +344,16 @@
    "imagen": "/img/promos/estuches-old-spice-cold-spice-1-39-por-set-2173.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2171",
    "canal": "OfertasSupermercadosES",
    "numero": 2171,
    "fecha": "2026-11-13T08:26:12+00:00",
-   "actualizado": "2026-11-17T14:34:50.147382+00:00",
+   "actualizado": "2026-12-19T07:55:49.828493+00:00",
    "slug": "estuche-adidas-ice-dive-en-carrefour-2-sets-por-2171",
    "titulo": "Estuche Adidas Ice Dive en Carrefour: 2 sets por unos 3€",
    "titulo_seo": "Estuche Adidas Ice Dive en Carrefour por unos 3€",
@@ -328,14 +365,16 @@
    "imagen": "/img/promos/estuche-adidas-ice-dive-en-carrefour-2-sets-por-2171.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2168",
    "canal": "OfertasSupermercadosES",
    "numero": 2168,
    "fecha": "2026-11-13T08:18:10+00:00",
-   "actualizado": "2026-11-17T10:25:30.762992+00:00",
+   "actualizado": "2026-12-19T07:55:49.828504+00:00",
    "slug": "pre-black-friday-en-carrefour-sets-adidas-y-cofres-2168",
    "titulo": "Pre Black Friday en Carrefour: sets Adidas y cofres de maquillaje",
    "titulo_seo": "Pre Black Friday en Carrefour: sets Adidas y maquillaje",
@@ -347,14 +386,16 @@
    "imagen": "/img/promos/pre-black-friday-en-carrefour-sets-adidas-y-cofres-2168.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2167",
    "canal": "OfertasSupermercadosES",
    "numero": 2167,
    "fecha": "2026-11-11T17:35:55+00:00",
-   "actualizado": "2026-11-17T10:24:51.954823+00:00",
+   "actualizado": "2026-12-19T07:55:49.828515+00:00",
    "slug": "nueva-tirada-de-la-ruleta-en-la-app-de-2167",
    "titulo": "Nueva tirada de la ruleta en la app de DIA",
    "titulo_seo": "Nueva tirada de la ruleta en la app de DIA",
@@ -366,14 +407,16 @@
    "imagen": "/img/promos/nueva-tirada-de-la-ruleta-en-la-app-de-2167.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2166",
    "canal": "OfertasSupermercadosES",
    "numero": 2166,
    "fecha": "2026-11-10T18:20:01+00:00",
-   "actualizado": "2026-11-17T14:34:41.622605+00:00",
+   "actualizado": "2026-12-19T07:55:49.828526+00:00",
    "slug": "prueba-productos-gratis-en-carrefour-con-el-club-5-2166",
    "titulo": "Prueba productos gratis en Carrefour con El Club 5 estrellas",
    "titulo_seo": "Club 5 estrellas de Carrefour (club de probador@s)",
@@ -385,14 +428,17 @@
    "imagen": "/img/promos/prueba-productos-gratis-en-carrefour-con-el-club-5-2166.jpg",
    "enlace": "https://docs.google.com/forms/d/e/1FAIpQLSc3ZDu_VwSA3ol0xO2Hrsv359i9slOArQNzsloLzi8rd5pwAQ/viewform",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-11-15",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2165",
    "canal": "OfertasSupermercadosES",
    "numero": 2165,
    "fecha": "2026-11-10T11:13:33+00:00",
-   "actualizado": "2026-11-17T14:34:34.625685+00:00",
+   "actualizado": "2026-12-19T07:55:49.828537+00:00",
    "slug": "carrefour-cupones-de-hasta-100-de-acumulacion-en-el-2165",
    "titulo": "Carrefour: cupones de hasta 100% de acumulación en El Club",
    "titulo_seo": "Cupones Carrefour 100% acumulación en El Club",
@@ -404,7 +450,10 @@
    "imagen": "/img/promos/carrefour-cupones-de-hasta-100-de-acumulacion-en-el-2165.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-11-22",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1784",
@@ -423,14 +472,15 @@
    "imagen": "/img/promos/mcflurry-gratis-en-la-app-de-mcdonald-s-con-1784.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "agotada"
+   "estado": "agotada",
+   "repaso": 1
   },
   {
    "id": "Mundopromosapp/1783",
    "canal": "Mundopromosapp",
    "numero": 1783,
    "fecha": "2026-11-06T17:05:03+00:00",
-   "actualizado": "2026-11-17T11:06:14.549144+00:00",
+   "actualizado": "2026-12-19T07:55:49.828550+00:00",
    "slug": "muestra-gratis-de-la-nueva-renergie-collagen-lift-xtend-1783",
    "titulo": "Muestra gratis de la nueva Rénergie Collagen Lift-Xtend Cream de Lancôme",
    "titulo_seo": "Muestra gratis Rénergie Collagen Lift-Xtend de Lancôme",
@@ -442,7 +492,9 @@
    "imagen": "/img/promos/muestra-gratis-de-la-nueva-renergie-collagen-lift-xtend-1783.jpg",
    "enlace": "https://lancome-es.beauty-campaigns.com/quiz/1862918_1221/ES_LLD_LAC_Renergie_MujerHoy.html?fbclid=IwVERDUAVa5Z5leHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH5UdBYwy2jLXWDHeiitRA1os0FyTQkZ0YOb9y_WDFJwBgcPT4gBJb8iDelr9_aem_9afJ5YIC7lIR_o7kKLOu1Q",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2163",
@@ -461,14 +513,16 @@
    "imagen": "/img/promos/reembolso-de-4-en-los-jarabes-pharysol-tos-2163.jpg",
    "enlace": "https://promocionpharysoltos.com/reva-pharysol-tos/form",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "activa",
+   "fecha_fin": "2027-01-31",
+   "repaso": 1
   },
   {
    "id": "Mundopromosapp/1782",
    "canal": "Mundopromosapp",
    "numero": 1782,
    "fecha": "2026-11-03T17:07:34+00:00",
-   "actualizado": "2026-11-17T14:33:52.912177+00:00",
+   "actualizado": "2026-12-19T07:55:49.828563+00:00",
    "slug": "6-perfumes-gratis-de-yodeyma-solo-pagas-2-90-1782",
    "titulo": "6 perfumes gratis de Yodeyma: solo pagas 2,90€ de envío",
    "titulo_seo": "6 perfumes gratis de Yodeyma por 2,90€ de envío",
@@ -480,14 +534,16 @@
    "imagen": null,
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1781",
    "canal": "Mundopromosapp",
    "numero": 1781,
    "fecha": "2026-11-03T16:30:51+00:00",
-   "actualizado": "2026-11-17T10:23:26.236581+00:00",
+   "actualizado": "2026-12-19T07:55:49.828575+00:00",
    "slug": "2-semanas-de-gimnasio-gratis-en-basic-fit-1781",
    "titulo": "2 semanas de gimnasio gratis en Basic-Fit",
    "titulo_seo": "2 semanas de gimnasio gratis en Basic-Fit",
@@ -499,7 +555,9 @@
    "imagen": "/img/promos/2-semanas-de-gimnasio-gratis-en-basic-fit-1781.jpg",
    "enlace": "https://member.basic-fit.com/language-country?redirectPath=%2Fsignup%2FBlackFriday_FitTogether",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2162",
@@ -518,14 +576,15 @@
    "imagen": "/img/promos/nescafe-roastery-pruebalo-gratis-con-reembolso-promocion-finalizada-2162.jpg",
    "enlace": "https://www.nestlefamilyclub.es/promociones/nescafe-roastery-pruebalo-gratis",
    "enlaces_extra": [],
-   "estado": "agotada"
+   "estado": "agotada",
+   "repaso": 1
   },
   {
    "id": "Mundopromosapp/1780",
    "canal": "Mundopromosapp",
    "numero": 1780,
    "fecha": "2026-10-29T10:57:47+00:00",
-   "actualizado": "2026-11-17T10:23:19.856120+00:00",
+   "actualizado": "2026-12-19T07:55:49.828587+00:00",
    "slug": "muestra-gratis-de-serum-skinceuticals-a-casa-1780",
    "titulo": "Muestra gratis de sérum SkinCeuticals a casa",
    "titulo_seo": "Muestra gratis de sérum SkinCeuticals a casa",
@@ -537,14 +596,16 @@
    "imagen": "/img/promos/muestra-gratis-de-serum-skinceuticals-a-casa-1780.jpg",
    "enlace": "https://skinceuticals-es.beauty-campaigns.com/quiz/1865696_1221/ES_LDB_SKC_20261101_SMPLPDRNPTIOX_DIG_AC_X_ALL_ALL_X_OS_FORM_META_MD_SMPL_SMPL_A.html",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1779",
    "canal": "Mundopromosapp",
    "numero": 1779,
    "fecha": "2026-10-29T08:36:43+00:00",
-   "actualizado": "2026-11-17T10:23:12.710066+00:00",
+   "actualizado": "2026-12-19T07:55:49.828599+00:00",
    "slug": "muestra-gratis-del-perfume-one-million-black-de-rabanne-1779",
    "titulo": "Muestra gratis del perfume One Million Black de Rabanne",
    "titulo_seo": "Muestra gratis One Million Black de Rabanne",
@@ -556,14 +617,16 @@
    "imagen": "/img/promos/muestra-gratis-del-perfume-one-million-black-de-rabanne-1779.jpg",
    "enlace": "https://www.instagram.com/rabanne?igsh=cWg5ejZ4cWF5YWZy",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2161",
    "canal": "OfertasSupermercadosES",
    "numero": 2161,
    "fecha": "2026-10-27T13:13:13+00:00",
-   "actualizado": "2026-11-17T14:34:14.779788+00:00",
+   "actualizado": "2026-12-19T07:55:49.828610+00:00",
    "slug": "carrefour-40-de-descuento-en-juguetes-y-bicicletas-2161",
    "titulo": "Carrefour: 40% de descuento en juguetes y bicicletas",
    "titulo_seo": "Carrefour: 40% en juguetes y bicicletas",
@@ -575,14 +638,17 @@
    "imagen": "/img/promos/carrefour-40-de-descuento-en-juguetes-y-bicicletas-2161.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-11-04",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2160",
    "canal": "OfertasSupermercadosES",
    "numero": 2160,
    "fecha": "2026-10-26T20:52:17+00:00",
-   "actualizado": "2026-11-17T10:24:07.820266+00:00",
+   "actualizado": "2026-12-19T07:55:49.828622+00:00",
    "slug": "pruebalo-gratis-reembolso-de-crema-de-untar-president-chili-2160",
    "titulo": "Pruébalo gratis: reembolso de crema de untar President Chili",
    "titulo_seo": "Reembolso crema de untar President Chili: hasta 2,10€",
@@ -594,14 +660,16 @@
    "imagen": "/img/promos/pruebalo-gratis-reembolso-de-crema-de-untar-president-chili-2160.jpg",
    "enlace": "https://pruebachili.president.es/",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2158",
    "canal": "OfertasSupermercadosES",
    "numero": 2158,
    "fecha": "2026-10-26T19:30:08+00:00",
-   "actualizado": "2026-11-17T14:34:04.913712+00:00",
+   "actualizado": "2026-12-19T07:55:49.828633+00:00",
    "slug": "cupones-gratis-de-lidl-en-la-app-gnocchi-galleta-2158",
    "titulo": "Cupones gratis de Lidl en la app: gnocchi, galleta y hamburguesa",
    "titulo_seo": "Cupones gratis de Lidl en la app: gnocchi, galleta y más",
@@ -613,14 +681,16 @@
    "imagen": "/img/promos/cupones-gratis-de-lidl-en-la-app-gnocchi-galleta-2158.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2154",
    "canal": "OfertasSupermercadosES",
    "numero": 2154,
    "fecha": "2026-10-26T09:03:53+00:00",
-   "actualizado": "2026-11-17T10:24:01.414169+00:00",
+   "actualizado": "2026-12-19T07:55:49.828644+00:00",
    "slug": "mas-de-100-productos-a-1-en-dia-hasta-2154",
    "titulo": "Más de 100 productos a 1€ en DIA hasta el 03/11",
    "titulo_seo": "Más de 100 productos a 1€ en DIA hasta el 03/11",
@@ -632,14 +702,17 @@
    "imagen": "/img/promos/mas-de-100-productos-a-1-en-dia-hasta-2154.jpg",
    "enlace": null,
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-11-03",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1778",
    "canal": "Mundopromosapp",
    "numero": 1778,
    "fecha": "2026-10-15T13:37:05+00:00",
-   "actualizado": "2026-11-17T11:06:00.228501+00:00",
+   "actualizado": "2026-12-19T07:55:49.828654+00:00",
    "slug": "dos-snacks-de-schar-sin-gluten-gratis-para-los-1778",
    "titulo": "Dos snacks de Schär sin gluten gratis para los primeros 5.000",
    "titulo_seo": "Muestra gratis de snacks Schär sin gluten",
@@ -651,14 +724,16 @@
    "imagen": "/img/promos/dos-snacks-de-schar-sin-gluten-gratis-para-los-1778.jpg",
    "enlace": "https://pruebaschar.gelt.com/?fbclid=PAdGRleAU9sy5leHRuA2FlbQIxMQBwZG9mAmZkaWQWUQXXag1SX14zegNKxrQLkAd1MZ1Ep3NydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp_eAlQpDt3S5csStgTafwa_cQF2RKsJvquP-9tSLFhvG1Wl9RT1KlakaF6ow_aem_rhU7J7JulJpdEGu_jTlKMg",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1777",
    "canal": "Mundopromosapp",
    "numero": 1777,
    "fecha": "2026-10-12T17:25:18+00:00",
-   "actualizado": "2026-11-17T10:22:27.796731+00:00",
+   "actualizado": "2026-12-19T07:55:49.828666+00:00",
    "slug": "champu-y-acondicionador-nuniq-gratis-solo-pagas-el-envio-1777",
    "titulo": "Champú y acondicionador Nuniq gratis: solo pagas el envío de 5,50€",
    "titulo_seo": "Champú y acondicionador Nuniq gratis: solo envío",
@@ -670,14 +745,16 @@
    "imagen": "/img/promos/champu-y-acondicionador-nuniq-gratis-solo-pagas-el-envio-1777.jpg",
    "enlace": "https://nuniq.io/es/pages/free-minis",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1776",
    "canal": "Mundopromosapp",
    "numero": 1776,
    "fecha": "2026-10-08T09:59:01+00:00",
-   "actualizado": "2026-11-17T10:22:21.687787+00:00",
+   "actualizado": "2026-12-19T07:55:49.828677+00:00",
    "slug": "muestra-gratis-de-mascarilla-keratin-alpha-sleek-de-l-1776",
    "titulo": "Muestra gratis de mascarilla Keratin Alpha Sleek de L'Oréal",
    "titulo_seo": "Muestra gratis L'Oréal Professionnel Keratin Alpha Sleek",
@@ -689,14 +766,17 @@
    "imagen": "/img/promos/muestra-gratis-de-mascarilla-keratin-alpha-sleek-de-l-1776.jpg",
    "enlace": "https://lorealprofessionnel-es.beauty-campaigns.com/quiz/1855730_1221/ESPPOLOP20261009SAMPLINGKASMGMDIGMGMXWMLTXOSFORMNLBRDSMPLSMPLC.html",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-10-30",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1775",
    "canal": "Mundopromosapp",
    "numero": 1775,
    "fecha": "2026-10-06T09:30:45+00:00",
-   "actualizado": "2026-11-17T10:22:15.457173+00:00",
+   "actualizado": "2026-12-19T07:55:49.828688+00:00",
    "slug": "taco-supreme-gratis-en-taco-bell-este-6-de-1775",
    "titulo": "Taco Supreme gratis en Taco Bell este 6 de octubre",
    "titulo_seo": "Taco Supreme gratis en Taco Bell el 6 de octubre",
@@ -708,14 +788,17 @@
    "imagen": "/img/promos/taco-supreme-gratis-en-taco-bell-este-6-de-1775.jpg",
    "enlace": "?q=%23Gratis",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-10-06",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1774",
    "canal": "Mundopromosapp",
    "numero": 1774,
    "fecha": "2026-09-24T17:37:25+00:00",
-   "actualizado": "2026-11-17T11:05:54.051954+00:00",
+   "actualizado": "2026-12-19T07:55:49.828697+00:00",
    "slug": "entradas-gratis-para-el-preestreno-de-la-nueva-pelicula-1774",
    "titulo": "Entradas gratis para el preestreno de la nueva película de José Mota",
    "titulo_seo": "Entradas gratis preestreno José Mota: 1 de octubre",
@@ -727,14 +810,17 @@
    "imagen": "/img/promos/entradas-gratis-para-el-preestreno-de-la-nueva-pelicula-1774.jpg",
    "enlace": "https://acontracorrientefilms.ac-page.com/arribatutto",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "fecha_fin": "2026-10-01",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1773",
    "canal": "Mundopromosapp",
    "numero": 1773,
    "fecha": "2026-09-24T16:31:10+00:00",
-   "actualizado": "2026-11-17T11:05:47.484397+00:00",
+   "actualizado": "2026-12-19T07:55:49.828709+00:00",
    "slug": "muestra-gratis-de-crema-facial-rituals-homme-1773",
    "titulo": "Muestra gratis de crema facial Rituals Homme",
    "titulo_seo": "Muestra gratis crema facial Rituals Homme",
@@ -748,14 +834,16 @@
    "enlaces_extra": [
     "https://www.facebook.com/RitualsCosmeticsES"
    ],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1772",
    "canal": "Mundopromosapp",
    "numero": 1772,
    "fecha": "2026-09-20T18:45:01+00:00",
-   "actualizado": "2026-11-17T10:21:53.957587+00:00",
+   "actualizado": "2026-12-19T07:55:49.828720+00:00",
    "slug": "pruebas-gratis-de-fairy-ultra-y-fairy-spray-con-1772",
    "titulo": "Pruebas gratis de Fairy Ultra y Fairy Spray con TRND",
    "titulo_seo": "Prueba gratis Fairy Ultra y Fairy Spray con TRND",
@@ -767,14 +855,16 @@
    "imagen": "/img/promos/pruebas-gratis-de-fairy-ultra-y-fairy-spray-con-1772.jpg",
    "enlace": "https://www.trnd.com/es/recommend/911f0a3f71444d34f74f02398dde3516",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1770",
    "canal": "Mundopromosapp",
    "numero": 1770,
    "fecha": "2026-09-16T14:21:19+00:00",
-   "actualizado": "2026-11-17T10:21:48.562732+00:00",
+   "actualizado": "2026-12-19T07:55:49.828732+00:00",
    "slug": "1-000-muestras-gratis-de-comida-humeda-para-gato-1770",
    "titulo": "1.000 muestras gratis de comida húmeda para gato Purina",
    "titulo_seo": "1.000 muestras gratis de comida húmeda para gato Purina",
@@ -786,14 +876,16 @@
    "imagen": "/img/promos/1-000-muestras-gratis-de-comida-humeda-para-gato-1770.jpg",
    "enlace": "https://juego.wamiz.es/quiz/1843260_2429/purina-one-wet-cat-inscripcion.html",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1769",
    "canal": "Mundopromosapp",
    "numero": 1769,
    "fecha": "2026-09-16T08:10:26+00:00",
-   "actualizado": "2026-11-17T10:21:43.415540+00:00",
+   "actualizado": "2026-12-19T07:55:49.828745+00:00",
    "slug": "muestra-gratis-de-carolina-herrera-la-bomba-1769",
    "titulo": "Muestra gratis de Carolina Herrera La Bomba",
    "titulo_seo": "Muestra gratis Carolina Herrera La Bomba: cómo conseguirla",
@@ -808,14 +900,16 @@
     "https://www.facebook.com/CarolinaHerreraNY",
     "https://www.tiktok.com/@carolinaherreraofficial?_r=1&amp;_t=ZN-99uhX9p8Fok"
    ],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1768",
    "canal": "Mundopromosapp",
    "numero": 1768,
    "fecha": "2026-09-15T19:31:38+00:00",
-   "actualizado": "2026-11-17T10:21:36.525909+00:00",
+   "actualizado": "2026-12-19T07:55:49.828757+00:00",
    "slug": "busca-10-000-probadores-para-el-nuevo-aceite-glowtox-1768",
    "titulo": "Busca 10.000 probadores para el nuevo Aceite Glowtox de Pantene",
    "titulo_seo": "Aceite Glowtox Pantene: probadores (club de probador@s)",
@@ -827,14 +921,16 @@
    "imagen": "/img/promos/busca-10-000-probadores-para-el-nuevo-aceite-glowtox-1768.jpg",
    "enlace": "https://www.trnd.com/es/proyectos/aceite-glowtox-pantene/info-producto",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "Mundopromosapp/1765",
    "canal": "Mundopromosapp",
    "numero": 1765,
    "fecha": "2026-09-14T09:30:01+00:00",
-   "actualizado": "2026-11-17T10:21:29.332012+00:00",
+   "actualizado": "2026-12-19T07:55:49.828768+00:00",
    "slug": "muestra-gratis-de-la-favorite-de-jean-paul-gaultier-1765",
    "titulo": "Muestra gratis de La Favorite de Jean Paul Gaultier",
    "titulo_seo": "Muestra gratis La Favorite Jean Paul Gaultier",
@@ -846,7 +942,9 @@
    "imagen": "/img/promos/muestra-gratis-de-la-favorite-de-jean-paul-gaultier-1765.jpg",
    "enlace": "https://www.tiktok.com/@jeanpaulgaultier?_r=1&_t=ZN-99iqc5WV5PD",
    "enlaces_extra": [],
-   "estado": "activa"
+   "estado": "agotada",
+   "repaso": 1,
+   "motivo_agotada": "fecha"
   },
   {
    "id": "OfertasSupermercadosES/2164",
